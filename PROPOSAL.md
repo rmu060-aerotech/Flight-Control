@@ -29,7 +29,7 @@ either.
 
 When constant wind of 0 to 5 m/s is added to the simulation, by how much do the
 episode length and the position error of the trained policy get worse, compared
-with a simple PID controller?
+with a simple controller?
 
 The paper only mentions wind briefly (in the supplementary video) and lists it as
 future work, so this seemed like a fair extension.
@@ -49,7 +49,8 @@ means my numbers may not match theirs exactly.
 
 - By the checkpoint: simulator working, TD3 trained for 300,000 steps, and an
   episode-length curve that I can compare with Fig. 4.
-- By the final hand-in: both ablations, the wind experiments with the PID
-  baseline, the paper, and the README with my skills profile link.
+- By the final hand-in: both ablations, the wind experiments with the baseline, the paper, and the README with my skills profile link.
+- If the reproduction does not work: I will train on a simpler hover task, keep
+  the wind experiment, and explain why my curve differs from the paper's.
 - If the reproduction does not work: I will train on a simpler hover task, keep
   the wind experiment, and explain why my curve differs from the paper's.
